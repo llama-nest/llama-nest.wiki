@@ -1,3 +1,5 @@
+<img width="1429" height="968" alt="Llama Nest Context Management UI" src="https://github.com/user-attachments/assets/de3485f4-08b1-4f11-83a4-523a24faafd4" />
+
 # 🦙 llama-nest
 
 > Persistent memory infrastructure for local AI systems.
