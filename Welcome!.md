@@ -1,4 +1,4 @@
-<img width="1429" height="968" alt="Llama Nest Context Management UI" src="https://github.com/user-attachments/assets/de3485f4-08b1-4f11-83a4-523a24faafd4" />
+<img width="600" height="400" alt="Llama Nest Context Management UI" src="https://github.com/user-attachments/assets/de3485f4-08b1-4f11-83a4-523a24faafd4" />
 
 # 🦙 llama-nest
 
